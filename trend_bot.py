@@ -1041,9 +1041,9 @@ def build_full_report_messages(macro, final_report_df, history_df, shock_alerts,
     messages = _chunk_lines("\n\n".join(first).split("\n"), "")
     messages[0] = messages[0].lstrip("\n")
 
-    # 2) Piyasa: sinyal dağılımı, küresel faktörler, şoklar
+    # 2) Piyasa: rejim (ilk mesaj gözden kaçabildiği için burada da), sinyal dağılımı, küresel faktörler, şoklar
     messages.append("\n\n".join(
-        [f"🧭 <b>Bugünün sinyalleri</b>\n{_signal_counts_line(df)}\n<i>Fiyat · ▲▼ trend · 4 haftalık momentum · 🌪/🌤 makro etki</i>"]
+        [_regime_line(macro), f"🧭 <b>Bugünün sinyalleri</b>\n{_signal_counts_line(df)}\n<i>Fiyat · ▲▼ trend · 4 haftalık momentum · 🌪/🌤 makro etki</i>"]
         + _macro_blocks(macro)[1:] + [_shock_block(shock_alerts)]))
 
     # Portföy bloğu yoksa (eski çağrı) çekirdek listesi ayrı mesaj olarak kalır
