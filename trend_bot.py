@@ -1094,6 +1094,46 @@ def send_telegram_message(messages):
             print(f"Telegram Gönderim Hatası: {e}")
         time.sleep(1)
 
+SIGNAL_ORDER = {code: i for i, (code, _, _) in enumerate(SIGNALS)}
+
+def build_full_signal_csv(final_report_df):
+    """Tüm varlıkların etiketi ve modelin tam yorumu. Telegram mesajları kısaltıldığı için ek dosya olarak gönderilir."""
+    rows = []
+    for _, r in final_report_df.iterrows():
+        text = str(r.get("AI Action & Risk Warning") or "")
+        sig = parse_signal(text)[0]
+        reason = text.split("]", 1)[1].strip(" -–|:") if "]" in text else text
+        rows.append({
+            "Sinyal": f"{sig[1]} {sig[2]}",
+            "Varlık": r.get("Asset"),
+            "Kategori": "Çekirdek" if r.get("Category") == "Core Foundation" else "Uydu",
+            "Fiyat": r.get("Price ($)"),
+            "Trend": str(r.get("Absolute Trend", "")).split(" ")[0],
+            f"{MOMENTUM_WEEKS} hafta momentum (%)": r.get(MOMENTUM_COL),
+            "1 hafta getiri (%)": r.get(RETURN_1W_COL),
+            "Makro etki (%)": _round_or_na(r.get("Macro_Impact"), 2),
+            "Makro sürücü": r.get("Macro_Driver") or "",
+            "Alternatif veri": r.get("AltData (Smart Money)", ""),
+            "Model yorumu": reason,
+            "_order": SIGNAL_ORDER.get(sig[0], len(SIGNALS)),
+        })
+    out = pd.DataFrame(rows)
+    mom = f"{MOMENTUM_WEEKS} hafta momentum (%)"
+    out = out.sort_values(["_order", mom], ascending=[True, False]).drop(columns="_order")
+    return out.to_csv(index=False).encode("utf-8-sig")
+
+def send_telegram_document(content, filename, caption=""):
+    if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_ID:
+        return
+    url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendDocument"
+    try:
+        resp = requests.post(url, data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption, "parse_mode": "HTML"},
+                             files={"document": (filename, content, "text/csv")}, timeout=30)
+        if resp.status_code != 200:
+            print(f"Telegram dosya hatası: {resp.status_code} - {resp.text}")
+    except Exception as e:
+        print(f"Telegram dosya gönderim hatası: {e}")
+
 def daily_core_health(macro):
     """Rebalance dışı günlerde portföyün erken uyarı taraması (fiyat + makro duyarlılık)."""
     impact = {}
@@ -1147,6 +1187,9 @@ if __name__ == "__main__":
             report_messages = build_full_report_messages(macro, final_report, history_df, shock_alerts, health, plan)
             print("\n\n".join(report_messages))
             send_telegram_message(report_messages)
+            stamp = dt.datetime.now(ZoneInfo("Europe/Zurich")).strftime("%Y-%m-%d")
+            send_telegram_document(build_full_signal_csv(final_report), f"alphaguard_sinyaller_{stamp}.csv",
+                                   f"📎 <b>Tüm sinyaller</b> · {len(final_report)} varlık, modelin tam yorumlarıyla")
         else:
             health = daily_core_health(macro)
             report_text = build_daily_message(macro, shock_alerts, health)
