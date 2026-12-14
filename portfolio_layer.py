@@ -35,10 +35,17 @@ PORTFOLIO = [
     ("TSM", "TSMC"),
     ("AMZN", "Amazon"),
     ("ISRG", "Intuitive Surgical"),
+    ("NVDA", "Nvidia"),
     # Metaller
     ("ZGLD.SW", "Swisscanto Gold ETF AA"),
+    ("ZSIL.SW", "Swisscanto Silver ETF"),
+    ("HG=F", "Bakır vadeli"),
     # Kripto
     ("BCHE.SW", "Invesco Global Blockchain"),
+    ("BTC-USD", "Bitcoin"),
+    ("NEAR-USD", "NEAR Protocol"),
+    # İsviçre bankacılık
+    ("UBSG.SW", "UBS"),
     # Türkiye
     ("TUR", "iShares MSCI Turkey ETF"),
 ]
