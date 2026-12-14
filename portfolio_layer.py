@@ -23,24 +23,28 @@ import yfinance as yf
 # --------------------------------------------------------------------
 # Sıra Telegram'daki sırayı belirler. Yahoo'da işlem görmeyen ürünler için vekil sembol kullanılır.
 PORTFOLIO = [
-    ("ZGLD.SW", "Swisscanto Gold ETF AA"),
-    ("XSPX.SW", "Xtrackers S&P 500 Swap"),
-    ("NXPI", "NXP Semiconductors"),
-    ("TSM", "TSMC"),
-    ("VAGX.SW", "Vanguard Global Agg. Bond"),
-    ("BCHE.SW", "Invesco Global Blockchain"),
-    ("SNDK", "Sandisk"),
-    ("XDEF.DE", "Xtrackers Europe Defence"),
-    ("AVGO", "Broadcom"),
-    ("CL=F", "WTI ham petrol vadeli"),
-    ("DOGE-USD", "Dogecoin"),
-    ("SMSN.IL", "Samsung Electronics (GDR)"),
+    # Çekirdek endeks ve tahvil
+    ("XDPU.SW", "Xtrackers S&P 500"),
     ("CSSMI.SW", "iShares SMI (CH)"),
+    ("VAGF.SW", "Vanguard Global Agg. Bond"),
+    # Fütürist
+    ("NXPI", "NXP Semiconductors"),
+    ("XDEF.DE", "Xtrackers Europe Defence"),
+    ("ASML", "ASML"),
+    ("SNDK", "Sandisk"),
+    ("TSM", "TSMC"),
+    ("AMZN", "Amazon"),
+    ("ISRG", "Intuitive Surgical"),
+    # Metaller
+    ("ZGLD.SW", "Swisscanto Gold ETF AA"),
+    # Kripto
+    ("BCHE.SW", "Invesco Global Blockchain"),
+    # Türkiye
     ("TUR", "iShares MSCI Turkey ETF"),
 ]
 PORTFOLIO_SYMBOLS = [p[0] for p in PORTFOLIO]
 # Yahoo bir kotasyonu döndürmezse aynı ürünün başka borsadaki kotasyonu kullanılır
-SYMBOL_FALLBACKS = {"XSPX.SW": "D5BM.DE", "XDEF.DE": "XDEF.MI", "VAGX.SW": "VAGX.L", "SMSN.IL": "005930.KS"}
+SYMBOL_FALLBACKS = {"XDPU.SW": "XDPU.L", "XDEF.DE": "XDEF.MI", "VAGF.SW": "VAGF.L", "XSPX.SW": "D5BM.DE", "VAGX.SW": "VAGX.L", "SMSN.IL": "005930.KS"}
 PORTFOLIO_NAMES = dict(PORTFOLIO)
 
 # --------------------------------------------------------------------

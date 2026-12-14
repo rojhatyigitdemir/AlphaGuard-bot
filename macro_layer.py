@@ -34,9 +34,11 @@ ETF_NEWS_PROXY = {
     "PALLC": "PA=F",       # paladyum
     "BNDW": "^TNX",        # küresel tahvil -> ABD 10Y faiz
     "VAGX": "^TNX",        # küresel tahvil (agregat)
+    "VAGF": "^TNX",        # küresel tahvil (agregat)
     "VOO": "^GSPC",        # S&P 500
     "VUSD": "^GSPC",       # S&P 500
     "XSPX": "^GSPC",       # S&P 500 (swap)
+    "XDPU": "^GSPC",       # S&P 500
     "XSPS": "^GSPC",       # S&P 500 (ters ETF; yön modele ayrıca bildirilir)
     "VDEA": "^STOXX50E",   # gelişmiş Avrupa
     "MSE": "^STOXX50E",    # Euro Stoxx 50
