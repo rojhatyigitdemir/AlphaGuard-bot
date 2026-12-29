@@ -9099,3 +9099,140 @@
 2026-12-29,ASTS,Downtrend / Reversal,26.5,DOWNTREND 🔴,-5.15,"[HOLD 🟡] Hacimli düşüş sürüyor, ancak makro etki nötr pozitif.",,,,,0.727,,9.37,,Risk-on,0.07,Hisse
 2026-12-29,RGTI,Downtrend / Reversal,10.23,DOWNTREND 🔴,-4.17,[SELL 🔴] Yüksek makro zarar ve içeriden satış riski baskılıyor.,,,,,0.191,,6.25,,Risk-on,-2.2,Hisse
 2026-12-29,LTC-USD,Downtrend / Reversal,39.57,DOWNTREND 🔴,14.19,[SELL 🔴] Kripto piyasasındaki aşırı korku ve negatif makro baskın.,,,,,,,,,Risk-on,-1.34,Kripto
+2026-12-29,XDPU.SW,Core Foundation,12.49,UPTREND 🟢,3.21,"[HOLD 🟡] Zayıf hacimli uptrend, makro belirsizlik nedeniyle temkinli duruş.",,,,,,,,,Risk-on,-0.36,Hisse
+2026-12-29,CSSMI.SW,Core Foundation,156.54,UPTREND 🟢,-0.55,[TRIM 🟠] Yüksek negatif makro etki ve zayıf getiri baskılıyor.,,,,,,,,,Risk-on,-1.41,Hisse
+2026-12-29,VAGF.SW,Core Foundation,0.0,UNKNOWN,0.0,"[HOLD 🟡] Sabit gelirli varlık, mevcut jeopolitik ortamda nötr korunmalı.",,,,,,,,,Risk-on,,
+2026-12-29,NXPI,Core Foundation,269.45,UPTREND 🟢,0.72,[HOLD 🟡] İçeriden satış baskısı ve zayıf hacim nedeniyle temkinliyiz,,,,,0.653,,3.12,,Risk-on,0.25,Volatilite
+2026-12-29,XDEF.DE,Core Foundation,33.47,UPTREND 🟢,6.61,[TRIM 🟠] Negatif makro etki ve zayıf hacimli yükseliş risk yaratıyor.,,,,,,,,,Risk-on,-1.83,Hisse
+2026-12-29,ASML,Core Foundation,1386.88,UPTREND 🟢,4.8,[HOLD 🟡] Makro baskı ve zayıflayan hacim yükselişi sınırlıyor,,,,,0.901,,4.69,,Risk-on,-0.78,Yen
+2026-12-29,SNDK,Core Foundation,87.2,DOWNTREND 🔴,-14.89,"[SELL 🔴] Negatif makro, düşüş trendi ve içeriden satış baskısı var",,,,,0.858,,12.35,,Risk-on,-1.06,Volatilite
+2026-12-29,TSM,Core Foundation,346.8,DOWNTREND 🔴,-2.94,[TRIM 🟠] Kötüleşen trend ve negatif makro baskısı sürüyor,,,,,1.083,,-40.08,,Risk-on,-0.35,Volatilite
+2026-12-29,AMZN,Core Foundation,274.3,UPTREND 🟢,7.77,[TRIM 🟠] Insider satışı ve yüksek negatif makro etki temkin gerektiriyor.,,,,,0.809,24.1,-35.08,,Risk-on,-1.55,Hisse
+2026-12-29,ISRG,Core Foundation,436.5,UPTREND 🟢,3.53,[TRIM 🟠] Negatif makro etki ve insider satışı yukarı yönü sınırlıyor.,,,,,0.758,,4.69,,Risk-on,-1.71,Hisse
+2026-12-29,NVDA,Core Foundation,141.88,DOWNTREND 🔴,2.21,"[TRIM 🟠] Düşüş trendi, insider satışı ve yüksek negatif makro etki.",,,,,0.716,16.43,-10.99,,Risk-on,-1.7,Hisse
+2026-12-29,ZGLD.SW,Core Foundation,919.0,DOWNTREND 🔴,-2.71,[SELL 🔴] Düşüş trendi ve artan hacimli satış baskısı hakim.,,,,,,,,,Risk-on,-1.46,Hisse
+2026-12-29,ZSIL.SW,Core Foundation,104.22,DOWNTREND 🔴,-6.56,[TRIM 🟠] Negatif makro etki ve düşen trend baskı yaratıyor.,,,,,,,,,Risk-on,-3.04,Hisse
+2026-12-29,HG=F,Core Foundation,5.48,DOWNTREND 🔴,-1.73,[TRIM 🟠] Düşen trend ve olumsuz makro baskıyı artırıyor.,,,,,,,,,Risk-on,-1.54,Hisse
+2026-12-29,BCHE.SW,Core Foundation,139.6,UPTREND 🟢,1.41,[HOLD 🟡] Yükselen trende rağmen kripto kaynaklı makro baskı sürüyor.,,,,,,,,,Risk-on,-1.66,Hisse
+2026-12-29,BTC-USD,Core Foundation,48269.12,DOWNTREND 🔴,4.01,"[SELL 🔴] Zayıf hacim, aşırı korku ve yüksek negatif makro etki.",,,,,,,,,Risk-on,-3.2,Kripto
+2026-12-29,NEAR-USD,Core Foundation,2.24,DOWNTREND 🔴,-22.43,[SELL 🔴] Kripto piyasasındaki derin korku ve yüksek negatif makro etki.,,,,,,,,,Risk-on,-4.37,Kripto
+2026-12-29,UBSG.SW,Core Foundation,38.32,UPTREND 🟢,1.38,[HOLD 🟡] Yükselen trend var ancak içerideki zayıf hacim temkinli tutuyor.,,,,,,,,,Risk-on,-1.15,Hisse
+2026-12-29,TUR,Core Foundation,28.69,UPTREND 🟢,4.23,[HOLD 🟡] Pozitif trende rağmen zayıf hacim ve makro baskı var.,,,,,,,,,Risk-on,-0.95,Dolar
+2026-12-29,ENA-USD,Dynamic Uptrend,0.12,UPTREND 🟢,33.02,[SELL 🔴] Negatif getiri ve yüksek makro etki satış baskısında.,,,,,,,,,Risk-on,-7.06,Kripto
+2026-12-29,XE,Dynamic Uptrend,11.25,UPTREND 🟢,31.89,[HOLD 🟡] Güçlü hacim ve trend var ancak içerideki satış baskısı bir kademe düşürüyor.,,,,,0.867,,6.25,,Risk-on,-2.9,Hisse
+2026-12-29,AVGO,Dynamic Uptrend,403.99,UPTREND 🟢,27.6,[HOLD 🟡] İçerideki satış baskısı ve negatif makro yükselişi sınırlıyor.,,,,,0.533,,2.45,,Risk-on,-0.65,Hisse
+2026-12-29,CRWV,Dynamic Uptrend,59.73,UPTREND 🟢,24.59,[HOLD 🟡] İçerideki satış baskısı sebebiyle yükseliş potansiyeli törpülendi.,,,,,1.567,,9.37,,Risk-on,1.11,Hisse
+2026-12-29,ANET,Dynamic Uptrend,236.41,UPTREND 🟢,20.59,[HOLD 🟡] Yükselen trend korunuyor ancak içerideki satış baskısı temkin gerektiriyor.,,,,,3.576,,3.12,,Risk-on,-0.2,Volatilite
+2026-12-29,CBRS,Dynamic Uptrend,124.13,UPTREND 🟢,17.82,[HOLD 🟡] Yüksek macro etkiye rağmen içeriden satış ve çip regülasyon baskısı var.,,,,,0.175,,6.25,,Risk-on,0.62,Volatilite
+2026-12-29,PLTR,Dynamic Uptrend,208.18,UPTREND 🟢,17.01,[TRIM 🟠] Negatif macro ve içeriden satış baskısı temkinli olmayı gerektiriyor.,,,,,0.852,,,,Risk-on,-3.39,Hisse
+2026-12-29,SPCX,Dynamic Uptrend,154.1,UPTREND 🟢,16.73,[HOLD 🟡] Güçlü analist algısına rağmen negatif faiz etkisi ve insider satış var.,,,,,0.376,,4.69,,Risk-on,-2.46,Faiz
+2026-12-29,META,Dynamic Uptrend,725.79,UPTREND 🟢,16.09,[TRIM 🟠] Yüksek chip muhasebe riski ve içeriden satış baskısı bulunuyor.,,,,,0.607,5.43,,,Risk-on,-1.76,Hisse
+2026-12-29,VST,Dynamic Uptrend,147.75,UPTREND 🟢,14.67,[HOLD 🟡] Nötr macro etkiye rağmen içeriden satış baskısı hareketi sınırlıyor.,,,,,1.199,,4.69,,Risk-on,-0.06,Volatilite
+2026-12-29,CEG,Dynamic Uptrend,276.88,UPTREND 🟢,11.62,[ACCUMULATE 🟢] İçeriden alış ve pozitif nükleer enerji talebi destekliyor.,,,,,2.31,,4.69,,Risk-on,-0.32,Volatilite
+2026-12-29,AXNA.F,Dynamic Uptrend,13.23,UPTREND 🟢,11.13,[HOLD 🟡] Negatif macro baskısı ve zayıf alternatif veri belirsizlik yaratıyor.,,,,,,,,,Risk-on,-2.2,Hisse
+2026-12-29,NFLX,Dynamic Uptrend,64.39,UPTREND 🟢,11.06,[TRIM 🟠] Negatif macro ve içeriden satış baskısı aşağı yönlü risk oluşturuyor.,,,,,1.01,,,,Risk-on,-2.68,Hisse
+2026-12-29,MP,Dynamic Uptrend,43.92,UPTREND 🟢,10.74,[ACCUMULATE 🟢] Güçlü getiri ve nadir toprak elementleri talebi momentumu artırıyor.,,,,,0.303,,9.37,,Risk-on,-2.81,Hisse
+2026-12-29,AMP.MI,Dynamic Uptrend,13.34,UPTREND 🟢,10.48,[HOLD 🟡] Tut analist tavsiyesi ve negatif macro etki zayıflatıyor.,,,,,,,,,Risk-on,-2.3,Hisse
+2026-12-29,SMCI,Dynamic Uptrend,26.97,UPTREND 🟢,9.93,"[SELL 🔴] Çip kısıtlamaları, negatif macro ve zayıf analist algısı baskılıyor.",,,,,1.339,,9.37,,Risk-on,-2.42,Hisse
+2026-12-29,LITE,Dynamic Uptrend,628.45,UPTREND 🟢,8.75,[HOLD 🟡] Zayıf hacim ve içeriden satış baskısı temkinli duruş gerektiriyor.,,,,,0.709,,4.69,,Risk-on,-0.3,Volatilite
+2026-12-29,OKLO,Dynamic Uptrend,21.42,UPTREND 🟢,8.4,[TRIM 🟠] Makro baskı ve insider satışı nedeniyle temkinli duruş.,,,,,0.599,,9.37,,Risk-on,-2.97,Hisse
+2026-12-29,PANW,Dynamic Uptrend,505.36,UPTREND 🟢,8.31,[HOLD 🟡] Olumlu makroya rağmen zayıf hacim ve insider satışı baskılıyor.,,,,,2.496,,4.69,,Risk-on,0.71,Dolar
+2026-12-29,IONQ,Dynamic Uptrend,33.4,UPTREND 🟢,7.78,[TRIM 🟠] Güçlü getiriye karşın ağır makro darbe ve içeride satış.,,,,,1.892,,9.37,,Risk-on,-4.19,Hisse
+2026-12-29,MCHP,Dynamic Uptrend,67.2,UPTREND 🟢,7.52,[HOLD 🟡] Yüksek analist tavsiyesi var ancak makro ve hacim zayıf.,,,,,1.119,,10.94,,Risk-on,-0.57,Hisse
+2026-12-29,ENR.DE,Dynamic Uptrend,139.38,UPTREND 🟢,7.18,"[ACCUMULATE 🟢] Trend güçlü, veri eksikliği var ama makro etkisi hafif.",,,,,,,,,Risk-on,-0.72,Kripto
+2026-12-29,RHM.DE,Dynamic Uptrend,855.8,UPTREND 🟢,6.95,[TRIM 🟠] Yüksek volatilite baskısı ve makro negatif etki yaratıyor.,,,,,,,,,Risk-on,-2.76,Volatilite
+2026-12-29,MPWR,Dynamic Uptrend,1427.31,UPTREND 🟢,6.54,[TRIM 🟠] Faiz baskısı ve insider satışı sebebiyle temkinli olunmalı.,,,,,0.508,,4.69,,Risk-on,-0.64,Faiz
+2026-12-29,SREN.SW,Dynamic Uptrend,153.15,UPTREND 🟢,6.5,[SELL 🔴] Analist sat notu ve negatif makro düşüşü tetikliyor.,,,,,,,,,Risk-on,-1.62,Faiz
+2026-12-29,AFX.DE,Dynamic Uptrend,34.22,UPTREND 🟢,6.41,[TRIM 🟠] Analist sat önerisi ve negatif makro risk yaratıyor.,,,,,,,,,Risk-on,-1.34,Hisse
+2026-12-29,SAF.PA,Dynamic Uptrend,329.7,UPTREND 🟢,6.35,[TRIM 🟠] Petrol kaynaklı makro baskı ve zayıf hacim mevcut.,,,,,,,,,Risk-on,-1.94,Petrol
+2026-12-29,ASML.AS,Dynamic Uptrend,1301.2,UPTREND 🟢,5.36,[ACCUMULATE 🟢] Güçlü analist desteği ve zayıf makro etkiyle tutulabilir.,,,,,,,,,Risk-on,-0.07,Yen
+2026-12-29,ACLN.SW,Dynamic Uptrend,72.55,UPTREND 🟢,5.22,[HOLD 🟡] Nötr tut tavsiyesi ve zayıf hacim nedeniyle beklemede.,,,,,,,,,Risk-on,-0.49,Hisse
+2026-12-29,TEM,Dynamic Uptrend,66.33,UPTREND 🟢,5.13,"[TRIM 🟠] Yüksek makro baskı, zayıf hacim ve içeriden satış var.",,,,,1.025,,4.69,,Risk-on,-5.83,Hisse
+2026-12-29,SFZN.SW,Dynamic Uptrend,72.6,UPTREND 🟢,5.07,[HOLD 🟡] Pozitif getiri ancak zayıf hacim ve veri eksikliği var.,,,,,,,,,Risk-on,-2.19,Hisse
+2026-12-29,XMTR,Dynamic Uptrend,119.8,UPTREND 🟢,4.45,[TRIM 🟠] Negatif makro darbe ve içeriden satış baskısı bulunuyor.,,,,,3.519,,,,Risk-on,-2.64,Hisse
+2026-12-29,ENPH,Dynamic Uptrend,22.82,UPTREND 🟢,4.3,"[TRIM 🟠] Makro etkiler zayıflatıyor, içeriden satış baskısı var.",,,,,0.384,,10.94,,Risk-on,-1.18,Hisse
+2026-12-29,IFX.DE,Dynamic Uptrend,49.02,UPTREND 🟢,4.23,[ACCUMULATE 🟢] Güçlü analist desteği ve olumlu makro yön var.,,,,,,,,,Risk-on,0.48,Petrol
+2026-12-29,TXN,Dynamic Uptrend,292.95,UPTREND 🟢,3.81,[ACCUMULATE 🟢] Sağlam yükseliş trendi ve olumlu analist konsensüsü var.,,,,,1.866,,4.69,,Risk-on,0.29,Hisse
+2026-12-29,SSYS,Dynamic Uptrend,5.46,UPTREND 🟢,3.78,[HOLD 🟡] Güçlü getiri var ancak hacim zayıf ve veri kısıtlı.,,,,,0.16,,,,Risk-on,-1.99,Hisse
+2026-12-29,GEV,Dynamic Uptrend,814.83,UPTREND 🟢,3.78,[ACCUMULATE 🟢] Yüksek analist alım oranı ve olumlu makro destek var.,,,,,1.217,,4.69,,Risk-on,0.28,Kripto
+2026-12-29,SHL.DE,Dynamic Uptrend,46.25,UPTREND 🟢,3.65,[HOLD 🟡] Negatif makro etki ve zayıf hacim temkinli olmayı gerektiriyor.,,,,,,,,,Risk-on,-1.81,Hisse
+2026-12-29,RGTI,Dynamic Uptrend,11.07,UPTREND 🟢,3.65,[TRIM 🟠] Olumsuz makro darbe ve içeriden satış riski var.,,,,,0.191,,6.25,,Risk-on,-3.64,Hisse
+2026-12-29,CHKP,Dynamic Uptrend,187.62,UPTREND 🟢,3.23,[TRIM 🟠] Yüksek put/call oranı ve içeriden satış baskısı mevcut.,,,,,3.894,,4.69,,Risk-on,-0.37,Hisse
+2026-12-29,SU.PA,Dynamic Uptrend,237.55,UPTREND 🟢,2.7,[ACCUMULATE 🟢] Güçlü analist alım oranı trendi destekliyor.,,,,,,,,,Risk-on,-0.55,Petrol
+2026-12-29,CCJ,Dynamic Uptrend,67.32,UPTREND 🟢,1.92,[HOLD 🟡] Volatilite baskısı ve zayıf hacme rağmen analist desteği sürüyor,,,,,0.976,,10.94,,Risk-on,-1.9,Volatilite
+2026-12-29,MU,Dynamic Uptrend,740.69,UPTREND 🟢,1.89,[TRIM 🟠] İçeriden satış ve makro baskı hissede zayıflık yaratıyor,,,,,0.366,,13.43,,Risk-on,-1.05,Volatilite
+2026-12-29,VOO,Dynamic Uptrend,678.93,UPTREND 🟢,1.74,[HOLD 🟡] Riskli ortamda zayıflayan hacim ve makro baskı temkinli tutuyor,,,,,,,,,Risk-on,-1.02,Hisse
+2026-12-29,GOOGL,Dynamic Uptrend,290.06,UPTREND 🟢,1.72,[HOLD 🟡] İçeriden satış baskısı ve negatif makro etki temkin gerektiriyor,,,,,0.422,15.15,-39.27,,Risk-on,-1.0,Hisse
+2026-12-29,VDEA.MI,Dynamic Uptrend,58.0,UPTREND 🟢,1.59,[HOLD 🟡] Yükseliş trendine rağmen zayıf hacim ve makro etkiler temkinli kılıyor,,,,,,,,,Risk-on,-0.14,Dolar
+2026-12-29,SHEL,Dynamic Uptrend,99.35,UPTREND 🟢,1.51,[HOLD 🟢] Petrol rüzgarı ve pozitif makro etki görünümü destekliyor,,,,,0.225,,4.69,,Risk-on,0.47,Petrol
+2026-12-29,GOOG,Dynamic Uptrend,285.72,UPTREND 🟢,1.49,[HOLD 🟡] Negatif makro etki ve içeriden satışlar yukarı hareketini sınırlıyor,,,,,1.289,-9.88,,,Risk-on,-0.9,Hisse
+2026-12-29,MSE.PA,Dynamic Uptrend,71.94,UPTREND 🟢,1.37,[HOLD 🟡] Trend pozitif ancak makro baskı ve zayıf hacim kararsız,,,,,,,,,Risk-on,-1.28,Hisse
+2026-12-29,BE,Dynamic Uptrend,218.37,UPTREND 🟢,1.33,[ACCUMULATE 🟢] Güçlü getiri ve petrol/enerji desteği içeriden satışa rağmen güçlü,,,,,0.501,,4.69,,Risk-on,1.68,Hisse
+2026-12-29,BRK-A,Dynamic Uptrend,884593.0,UPTREND 🟢,1.3,[TRIM 🟠] Analist sat sinyali ve içeriden satışlar zayıflık gösteriyor,,,,,,,,,Risk-on,-0.23,Hisse
+2026-12-29,PLATC.SW,Dynamic Uptrend,16.03,UPTREND 🟢,0.94,[HOLD 🟡] Yüksek getiri var ancak güçlü makro baskı temkinli olmayı gerektiriyor,,,,,,,,,Risk-on,-2.2,Hisse
+2026-12-29,CVX,Dynamic Uptrend,214.25,UPTREND 🟢,0.91,[ACCUMULATE 🟢] Artan petrol fiyatları ve güçlü haber akışı destekliyor,,,,,0.168,,4.69,,Risk-on,0.86,Petrol
+2026-12-29,SPSN.SW,Dynamic Uptrend,134.8,UPTREND 🟢,0.9,[HOLD 🟡] Zayıf hacim ve negatif makro etki temkinli tutuyor.,,,,,,,,,Risk-on,-0.84,Faiz
+2026-12-29,HON,Dynamic Uptrend,234.38,UPTREND 🟢,0.7,[TRIM 🟠] İçeriden satış ve negatif makro baskısı yaratıyor.,,,,,4.595,,4.69,,Risk-on,-1.12,Faiz
+2026-12-29,SQN.SW,Dynamic Uptrend,33.44,UPTREND 🟢,0.66,[HOLD 🟡] Yüksek negatif makro etki ve zayıf hacim engelliyor.,,,,,,,,,Risk-on,-1.9,Hisse
+2026-12-29,RKLB,Dynamic Uptrend,56.28,UPTREND 🟢,0.63,[HOLD 🟡] Güçlü analist tavsiyesine rağmen içeriden satış ve makro baskı var.,,,,,0.421,,10.94,,Risk-on,-1.76,Hisse
+2026-12-29,ROK,Dynamic Uptrend,404.73,UPTREND 🟢,0.52,[HOLD 🟡] Nötr içeriden işlemler ve zayıf hacim temkin gerektiriyor.,,,,,0.291,,,,Risk-on,-0.81,Hisse
+2026-12-29,XSPS.MI,Dynamic Uptrend,5.45,UPTREND 🟢,0.44,[HOLD 🟡] Negatif getiri ve zayıf hacim ile beklentiler sınırlı.,,,,,,,,,Risk-on,1.3,Hisse
+2026-12-29,CHDVD.SW,Dynamic Uptrend,210.9,UPTREND 🟢,0.43,[HOLD 🟡] Yüksek volatilite makro etkisi ve zayıf hacim baskılıyor.,,,,,,,,,Risk-on,-1.45,Volatilite
+2026-12-29,BLK,Dynamic Uptrend,1141.89,UPTREND 🟢,0.26,[TRIM 🟠] Güçlü analist görüşüne rağmen yüksek negatif makro etki var.,,,,,0.931,,4.69,,Risk-on,-2.01,Hisse
+2026-12-29,VSML.AS,Dynamic Uptrend,4.38,UPTREND 🟢,0.1,[ACCUMULATE 🟢] Pozitif getiri ve uptrend trendi destekliyor.,,,,,,,,,Risk-on,,
+2026-12-29,ABBN.SW,Dynamic Uptrend,70.58,UPTREND 🟢,0.09,[HOLD 🟡] Zayıf hacim ve tut tavsiyeleri temkinli duruş gerektiriyor.,,,,,,,,,Risk-on,-0.4,Kripto
+2026-12-29,XDGU.SW,Dynamic Uptrend,12.77,UPTREND 🟢,0.0,[HOLD 🟡] Nötr getiri ve zayıf hacim dinamizmi engelliyor.,,,,,,,,,Risk-on,-0.03,Kripto
+2026-12-29,AMSC,Dynamic Uptrend,25.26,UPTREND 🟢,0.0,[HOLD 🟡] İçeriden satış baskısı ve zayıf hacim temkinli kılıyor.,,,,,0.366,,,,Risk-on,0.18,Volatilite
+2026-12-29,ASTS,Dynamic Uptrend,27.91,UPTREND 🟢,-0.11,[TRIM 🟠] Negatif makro ve riskli opsiyon verisi baskı yaratıyor,,,,,0.727,,3.12,,Risk-on,-1.18,Hisse
+2026-12-29,LMT,Dynamic Uptrend,624.4,UPTREND 🟢,-0.43,[HOLD 🟡] Jeopolitik gerginlikler var ancak içeriden satış baskısı mevcut,,,,,1.435,,4.69,,Risk-on,-0.45,Volatilite
+2026-12-29,CRWD,Dynamic Uptrend,265.57,UPTREND 🟢,-0.65,[ACCUMULATE 🟢] Güçlü analist desteği ve olumlu makro etki var,,,,,0.941,,4.69,,Risk-on,1.2,Dolar
+2026-12-29,O,Dynamic Uptrend,59.81,UPTREND 🟢,-0.73,[TRIM 🟠] Zayıf hacim ve içeriden satış nedeniyle temkinli duruş,,,,,0.36,,6.25,,Risk-on,-1.12,Hisse
+2026-12-29,IWME.AS,Dynamic Uptrend,7.38,UPTREND 🟢,-0.93,[HOLD 🟡] Yükseliş trendinde ancak zayıf hacim ve makro baskı var,,,,,,,,,Risk-on,-0.63,Hisse
+2026-12-29,SIE.DE,Dynamic Uptrend,264.35,UPTREND 🟢,-1.29,[HOLD 🟡] Güçlü analist tavsiyesi var fakat negatif makro etkilenme,,,,,,,,,Risk-on,-1.4,Hisse
+2026-12-29,INTC,Dynamic Uptrend,57.69,UPTREND 🟢,-1.4,[ACCUMULATE 🟢] İçeriden alımlar ve yükseliş trendi görünümü destekliyor,,,,,1.399,,,,Risk-on,-0.19,Hisse
+2026-12-29,ALL,Dynamic Uptrend,263.63,UPTREND 🟢,-1.41,[TRIM 🟠] Yüksek put/call oranı ve içeriden satış baskısı var,,,,,3.894,,,,Risk-on,-0.47,Hisse
+2026-12-29,AMGN,Dynamic Uptrend,475.44,UPTREND 🟢,-2.04,[TRIM 🟠] Derin negatif makro darbe ve içeriden satış var,,,,,1.182,,4.69,,Risk-on,-2.73,Yen
+2026-12-29,ETN,Dynamic Uptrend,335.41,UPTREND 🟢,-2.15,[ACCUMULATE 🟢] İçeriden alımlar ve güçlü analist konsensüsü sürüyor,,,,,2.136,,4.69,,Risk-on,0.27,Kripto
+2026-12-29,PBE,Dynamic Uptrend,98.95,UPTREND 🟢,-2.42,[HOLD 🟡] Yüksek negatif makro etki ve zayıf hacim var,,,,,,,,,Risk-on,-1.94,Hisse
+2026-12-29,VRT,Dynamic Uptrend,186.81,UPTREND 🟢,-2.47,[ACCUMULATE 🟢] Güçlü AI altyapı talebi ve analist alım desteği,,,,,0.975,,3.12,,Risk-on,0.57,Petrol
+2026-12-29,SBIO.AS,Dynamic Uptrend,72.92,UPTREND 🟢,-2.95,[TRIM 🟠] Zayıf hacim ve negatif makro etki baskı yaratıyor,,,,,,,,,Risk-on,-1.44,Hisse
+2026-12-29,IVZ,Dynamic Uptrend,28.08,UPTREND 🟢,-3.49,[TRIM 🟠] İçeriden satış ve negatif makro baskısıyla temkinli yaklaşım,,,,,1.461,,9.37,,Risk-on,-1.41,Hisse
+2026-12-29,CHYM,Dynamic Uptrend,33.61,UPTREND 🟢,-4.63,[ACCUMULATE 🟢] Güçlü analist konsensüsüne rağmen içeriden satış risk oluşturuyor,,,,,0.74,,6.25,,Risk-on,-3.88,Hisse
+2026-12-29,TSLA,Dynamic Uptrend,388.14,UPTREND 🟢,-5.48,[TRIM 🟠] Yüksek volatilite ve içeriden satış baskıyı artırıyor,,,,,0.433,40.43,-36.86,,Risk-on,-1.48,Hisse
+2026-12-29,LRCX,Downtrend / Reversal,184.35,DOWNTREND 🔴,-6.18,[HOLD 🟡] Çip sektörü düzenlemeleri ve negatif makro etkiliyor,,,,,0.536,,3.12,,Risk-on,-0.65,Petrol
+2026-12-29,TKA.DE,Downtrend / Reversal,10.93,DOWNTREND 🔴,-2.84,[SELL 🔴] Düşüş trendi ve olumsuz makro baskı sürüyor,,,,,,,,,Risk-on,-3.76,Hisse
+2026-12-29,ACN,Downtrend / Reversal,229.44,DOWNTREND 🔴,-10.6,[TRIM 🟠] Negatif makro etki ve düşüş trendi baskılıyor,,,,,0.422,,4.69,,Risk-on,-2.48,Hisse
+2026-12-29,AMAT,Downtrend / Reversal,301.71,DOWNTREND 🔴,-6.18,[HOLD 🟡] Düşüş trendine rağmen pozitif makro etki dengeliyor,,,,,1.045,,4.69,,Risk-on,0.24,Hisse
+2026-12-29,SPCE,Downtrend / Reversal,1.15,DOWNTREND 🔴,-13.16,[SELL 🔴] Yüksek negatif makro darbe ve düşüş trendi,,,,,0.207,,,,Risk-on,-7.12,Dolar
+2026-12-29,KLAC,Downtrend / Reversal,140.38,DOWNTREND 🔴,-3.61,[TRIM 🟠] İçeriden satış ve düşüş trendi aşağı çekiyor,,,,,0.246,,4.69,,Risk-on,-0.79,Hisse
+2026-12-29,ICP-USD,Downtrend / Reversal,1.42,DOWNTREND 🔴,-13.1,[SELL 🔴] Kripto piyasasında aşırı korku ve düşüş trendi,,,,,,,,,Risk-on,-1.53,Kripto
+2026-12-29,NVO,Downtrend / Reversal,40.07,DOWNTREND 🔴,-2.81,[TRIM 🟠] Düşüş trendi ve zayıf analist notu baskılıyor,,,,,1.042,,4.69,,Risk-on,-1.35,Hisse
+2026-12-29,TER,Downtrend / Reversal,222.76,DOWNTREND 🔴,-5.45,[TRIM 🟠] Çip regülasyonları ve zayıf hacim nedeniyle azaltılmalı,,,,,0.733,,4.69,,Risk-on,0.87,Kripto
+2026-12-29,VACN.SW,Downtrend / Reversal,475.8,DOWNTREND 🔴,-3.15,[HOLD 🟡] Negatif makro etki ve düşüş trendi baskılıyor,,,,,,,,,Risk-on,-0.57,Petrol
+2026-12-29,PSPN.SW,Downtrend / Reversal,148.5,DOWNTREND 🔴,0.2,[HOLD 🟡] Yüksek faiz baskısı ve zayıf hacim temkinli tutuyor,,,,,,,,,Risk-on,-0.91,Faiz
+2026-12-29,COTN.SW,Downtrend / Reversal,273.6,DOWNTREND 🔴,-5.13,[HOLD 🟡] Zayıf hacim ve petrol riskleri nedeniyle izlenmeli,,,,,,,,,Risk-on,-0.95,Petrol
+2026-12-29,GALE.SW,Downtrend / Reversal,87.2,DOWNTREND 🔴,-2.3,[HOLD 🟡] Zayıf hacim ve düşüş trendi yönü sınırlıyor,,,,,,,,,Risk-on,-0.33,Hisse
+2026-12-29,ONON,Downtrend / Reversal,28.81,DOWNTREND 🔴,-7.09,[TRIM 🟠] Yüksek negatif makro etki ve içeriden satış var,,,,,0.377,,10.94,,Risk-on,-2.32,Hisse
+2026-12-29,NBIS,Downtrend / Reversal,95.66,DOWNTREND 🔴,-5.89,[ACCUMULATE 🟢] Güçlü makro etki ve analist alım desteği var,,,,,0.227,,3.12,,Risk-on,1.8,Volatilite
+2026-12-29,BA,Downtrend / Reversal,162.4,DOWNTREND 🔴,-4.18,[HOLD 🟡] İçeriden alım var ancak makro baskı sürüyor,,,,,0.667,,3.12,,Risk-on,-1.12,Hisse
+2026-12-29,VDEA.L,Downtrend / Reversal,61.85,DOWNTREND 🔴,-0.23,[HOLD 🟡] Artan hacme rağmen faiz baskısı devam ediyor,,,,,,,,,Risk-on,-0.46,Faiz
+2026-12-29,SOL-USD,Downtrend / Reversal,59.74,DOWNTREND 🔴,-2.46,[SELL 🔴] Aşırı korku ve yüksek negatif makro etki baskılıyor,,,,,,,,,Risk-on,-3.63,Kripto
+2026-12-29,HLT,Downtrend / Reversal,356.87,DOWNTREND 🔴,-3.51,[TRIM 🟠] İçeriden satış ve negatif makro etki baskılıyor,,,,,0.917,,4.69,,Risk-on,-1.42,Hisse
+2026-12-29,VAGX.SW,Downtrend / Reversal,20.25,DOWNTREND 🔴,0.1,[HOLD 🟡] Zayıf hacim ve faiz baskısı yönü kısıtlıyor,,,,,,,,,Risk-on,-0.28,Faiz
+2026-12-29,SMSN.IL,Downtrend / Reversal,3426.0,DOWNTREND 🔴,-5.98,[TRIM 🟠] Negatif makro ve zayıf trend nedeniyle azaltılmalı,,,,,,,,,Risk-on,-1.47,Dolar
+2026-12-29,BNDW,Downtrend / Reversal,66.1,DOWNTREND 🔴,-0.99,[HOLD 🟡] Yüksek faiz ortamında tahviller temkinli tutulmalı,,,,,,,,,Risk-on,-0.32,Faiz
+2026-12-29,NOVN.SW,Downtrend / Reversal,130.36,DOWNTREND 🔴,-2.21,[TRIM 🟠] Negatif makro darbe ve AB rekabet ihlalleri baskılıyor,,,,,,,,,Risk-on,-1.34,Volatilite
+2026-12-29,BX,Downtrend / Reversal,115.2,DOWNTREND 🔴,-5.48,[TRIM 🟠] İçeriden satışlar ve yüksek makro risk baskı yaratıyor,,,,,0.736,,4.69,,Risk-on,-2.17,Hisse
+2026-12-29,WT,Downtrend / Reversal,17.95,DOWNTREND 🔴,-15.29,[TRIM 🟠] İçeriden satışlar ve düşüş trendi baskıyı artırıyor,,,,,0.199,,,,Risk-on,-1.63,Hisse
+2026-12-29,MSFT,Downtrend / Reversal,464.03,DOWNTREND 🔴,3.12,[TRIM 🟠] İçeriden satışlar ve negatif makro baskı oluşturuyor,,,,,0.24,17.73,-29.41,,Risk-on,-1.44,Hisse
+2026-12-29,SYM,Downtrend / Reversal,33.62,DOWNTREND 🔴,-14.45,[TRIM 🟠] Zayıf getiri ve içeriden satışlar risk yaratıyor,,,,,0.746,,10.94,,Risk-on,-2.04,Hisse
+2026-12-29,DKS,Downtrend / Reversal,125.39,DOWNTREND 🔴,-11.18,[ACCUMULATE 🟢] İçeriden alımlar düşüş trendine rağmen fırsat sunuyor,,,,,0.411,,3.12,,Risk-on,-1.52,Hisse
+2026-12-29,AAL,Downtrend / Reversal,12.1,DOWNTREND 🔴,-1.26,"[SELL 🔴] Jeopolitik riskler, petrol baskısı ve içeriden satışlar var",,,,,1.225,,6.25,,Risk-on,-3.46,Petrol
+2026-12-29,ETH-USD,Downtrend / Reversal,1549.17,DOWNTREND 🔴,8.24,[SELL 🔴] Aşırı korku ve yüksek negatif makro darbe riski,,,,,,,,,Risk-on,-3.48,Kripto
+2026-12-29,SOFI,Downtrend / Reversal,13.11,DOWNTREND 🔴,1.35,[SELL 🔴] Yüksek içeriden satış baskısı ve negatif makro etki,,,,,1.542,,6.25,,Risk-on,-3.67,Hisse
+2026-12-29,ALAB,Downtrend / Reversal,202.18,DOWNTREND 🔴,0.37,[HOLD 🟡] Yüksek analist alım notu düşüş trendini kısmen dengeliyor,,,,,1.087,,3.12,,Risk-on,-0.48,Hisse
+2026-12-29,MSTR,Downtrend / Reversal,64.15,DOWNTREND 🔴,-0.39,"[SELL 🔴] Düşüş trendi, makro baskı ve içeriden satışlar riski artırıyor.",,,,,1.493,,9.37,,Risk-on,-6.21,Kripto
+2026-12-29,FLOKI-USD,Downtrend / Reversal,0.0,DOWNTREND 🔴,-2.93,[TRIM 🟠] Aşırı korku ve negatif makro etki altcoinleri zayıflatıyor.,,,,,,,,,Risk-on,-2.11,Kripto
+2026-12-29,DOGE-USD,Downtrend / Reversal,0.05,DOWNTREND 🔴,-5.41,[TRIM 🟠] Negatif trend ve zayıf hacim ile düşüş baskısı sürüyor.,,,,,,,,,Risk-on,-1.87,Kripto
+2026-12-29,LTC-USD,Downtrend / Reversal,40.19,DOWNTREND 🔴,15.99,[TRIM 🟠] Güçsüz hacim ve düşüş trendi satış baskısını doğruluyor.,,,,,,,,,Risk-on,-2.27,Kripto
+2026-12-29,FET-USD,Downtrend / Reversal,0.07,DOWNTREND 🔴,-21.67,[TRIM 🟠] Kripto piyasasındaki aşırı korku ve düşüş trendi baskılıyor.,,,,,,,,,Risk-on,-2.57,Kripto
